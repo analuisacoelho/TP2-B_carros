@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  xmlrpc-server:
+    build: .
+    container_name: xmlrpc-server
+    ports:
+      - "9000:9000"
+    volumes:
+      - data_volume:/data
+    restart: unless-stopped
+
+volumes:
+  data_volume:
